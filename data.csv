@@ -1,0 +1,10 @@
+ID,CustomerName,Product,Quantity,PricePerUnit,Date,Status
+1001,Alice,Laptop,1,5500.50,2024-10-01,Shipped
+1002,Bob,Mechanical Keyboard,2,499.00,2024-10-01,Pending
+1007,Grace,Monitor,1,2599.99,2024-10-05,Pending
+1003,Charlie,Wireless Mouse,5,129.90,2024-10-02,Shipped
+1004,David,Gaming Headset,1,350.00,2024-10-03,Cancelled
+1005,Eve,Laptop,1,5500.50,2024-10-03,Shipped
+1006,Frank,Mousepad,3,50.00,2024-10-04,Shipped
+1007,Grace,Monitor,1,1899.99,2024-10-05,Pending
+1007,Grace,Monitor,1,1899.99,2024-10-05,Pending

@@ -1,0 +1,47 @@
+[
+  {
+    "EmployeeID": "E001",
+    "Name": "Chen",
+    "Department": "Tech",
+    "Age": 30,
+    "City": "Shenzhen",
+    "Salary": 150000.00,
+    "IsManager": true
+  },
+  {
+    "EmployeeID": "E002",
+    "Name": "Liu",
+    "Department": "Sales",
+    "Age": 25,
+    "City": "Shanghai",
+    "Salary": 85000.50,
+    "IsManager": false
+  },
+  {
+    "EmployeeID": "E003",
+    "Name": "Feng",
+    "Department": "HR",
+    "Age": 35,
+    "City": "Beijing",
+    "Salary": 92000.00,
+    "IsManager": false
+  },
+  {
+    "EmployeeID": "E004",
+    "Name": "Xu",
+    "Department": "Tech",
+    "Age": 42,
+    "City": "Shenzhen",
+    "Salary": 180000.00,
+    "IsManager": true
+  },
+  {
+    "EmployeeID": "E005",
+    "Name": "Wu",
+    "Department": "Marketing",
+    "Age": 28,
+    "City": "Guangzhou",
+    "Salary": 78000.00,
+    "IsManager": false
+  }
+]
